@@ -1,4 +1,6 @@
 HELP.md
+**/data/*.mv.db
+**/data/*.trace.db
 .gradle
 build/
 !gradle/wrapper/gradle-wrapper.jar
